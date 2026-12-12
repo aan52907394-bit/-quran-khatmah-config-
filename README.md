@@ -1,4 +1,3 @@
-# -quran-khatmah-config-
 {
   "enabled": true,
   "title": "بث مباشر - المسجد الحرام",
